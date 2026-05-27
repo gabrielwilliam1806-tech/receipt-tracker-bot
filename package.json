@@ -1,0 +1,20 @@
+{
+  "name": "receipt-tracker-backend",
+  "version": "1.0.0",
+  "description": "Backend server for receipt tracking app with Telegram integration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "multer": "^2.1.1",
+    "node-cron": "^3.0.3",
+    "node-telegram-bot-api": "^0.66.0",
+    "sql.js": "^1.11.0"
+  }
+}
